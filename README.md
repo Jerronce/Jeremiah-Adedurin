@@ -3,7 +3,7 @@
 ![UoPeople Ambassador Badge](upBadge10k.jpg)
 
 ## 🚀 About Me
-I'm Jeremiah (Jerry) Adedurin, **Founder of Prae Technologies**, **AI Engineer**, **Software Engineer**, and **Product Builder**. I hold a **Bachelor of Science (B.Sc.) in Computer Science, Magna Cum Laude (High Honors), from University of the People** and develop AI-powered software products for a global audience. As a UoPeople Ambassador, I continue to advocate for accessible education.
+I'm Jeremiah (Jerry) Adedurin, **Founder & CTO of Prae Technologies**, **AI Engineer**, **Software Engineer**, and **Product Builder**. I hold a **Bachelor of Science (B.Sc.) in Computer Science, Magna Cum Laude (High Honors), from University of the People** and develop AI-powered software products for a global audience. As a UoPeople Ambassador, I continue to advocate for accessible education.
 
 ## 💻 What I Do
 - 🎯 Full-Stack Development (Frontend & Backend)
@@ -83,3 +83,9 @@ Channel: (https://www.youtube.com/@jerronce)
 ⭐ **Fun Fact:** I love turning coffee into code and ideas into reality!
 
 📫 **Open to opportunities:** Full-time, Contract, and Freelance work
+
+## Prae Technologies ecosystem
+
+[Prae Technologies](https://praetechnologies.online) is the public brand of Prae Automation Systems. Explore [PraeHire](https://praehire.com), [Farad AI](https://farad.praetechnologies.online), [PraChat](https://prachat.praetechnologies.online) and [Mexty](https://mexty.praetechnologies.online).
+
+Public MCP: https://mcp.praetechnologies.online/mcp. Customer support: [support@praetechnologies.online](mailto:support@praetechnologies.online). Personal portfolio: https://jerronce.github.io.
